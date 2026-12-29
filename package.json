@@ -1,0 +1,7 @@
+{
+  "name": "al-awda-novel-page",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
