@@ -11,6 +11,7 @@ const passwordFile = path.resolve(process.env.ADMIN_PASSWORD_FILE || path.join(r
 const sessionLifetimeMs = 8 * 60 * 60 * 1000;
 const sessions = new Map();
 const indexHtml = fs.readFileSync(path.join(root, "index.html"));
+const poster = fs.readFileSync(path.join(root, "images", "poster.jpg"));
 const adminPassword = getAdminPassword();
 const passwordHash = hash(adminPassword);
 let visitCount = readVisitCount();
@@ -196,6 +197,16 @@ const server = http.createServer(async (request, response) => {
         "Referrer-Policy": "strict-origin-when-cross-origin"
       });
       response.end(request.method === "HEAD" ? undefined : indexHtml);
+      return;
+    }
+
+    if ((request.method === "GET" || request.method === "HEAD") && url.pathname === "/images/poster.jpg") {
+      response.writeHead(200, {
+        "Content-Type": "image/jpeg",
+        "Cache-Control": "public, max-age=3600",
+        "X-Content-Type-Options": "nosniff"
+      });
+      response.end(request.method === "HEAD" ? undefined : poster);
       return;
     }
 
