@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رواية العودة | فهد سعد الله</title>
+<meta name="description" content="«من يعبر إلى الماضي عليه تحمل ضريبته.. ومن يصيبه الموت لا يعود مجدداً.»">
+<meta property="og:title" content="رواية العودة | فهد سعد الله">
+<meta property="og:image" content="images/poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #07090f; --gold: #f0b85a; --cream: #f3e6c8; --muted: #a89f8b; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh; display: flex; flex-direction: column;
+    background: radial-gradient(ellipse at 15% 50%, #2a1c0c 0, transparent 55%),
+                radial-gradient(ellipse at 85% 20%, #0f1a30 0, transparent 55%), var(--bg);
+    color: var(--cream); font-family: Tajawal, sans-serif;
+  }
+  main {
+    flex: 1; width: min(1100px, 100%); margin: auto; padding: 48px 24px;
+    display: grid; grid-template-columns: 1fr minmax(0, 460px); gap: 64px; align-items: center;
+  }
+  .kicker { color: var(--muted); font-size: 1.2rem; }
+  h1 { font: 700 clamp(4rem, 10vw, 7.5rem)/1.5 Amiri, serif; color: var(--gold); text-shadow: 0 0 40px #f0b85a55; }
+  .author { font-size: 1.4rem; }
+  hr { width: 90px; height: 2px; border: 0; margin: 32px 0; background: linear-gradient(to left, var(--gold), transparent); }
+  blockquote { font: 700 clamp(1.5rem, 2.8vw, 2rem)/1.9 Amiri, serif; }
+  .poster img {
+    display: block; width: 100%; height: auto; border-radius: 12px;
+    border: 1px solid #f0b85a44; box-shadow: 0 30px 80px #000c, 0 0 60px #f0b85a22;
+  }
+  footer { text-align: center; padding: 24px; color: var(--muted); font-size: .9rem; }
+  @media (max-width: 820px) {
+    main { grid-template-columns: minmax(0, 460px); justify-content: center; gap: 32px; padding: 24px 20px; text-align: center; }
+    .poster { order: -1; }
+    hr { margin: 24px auto; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <p class="kicker">رواية</p>
+    <h1>العودة</h1>
+    <p class="author">فهد سعد الله</p>
+    <hr>
+    <blockquote>«من يعبر إلى الماضي عليه تحمل ضريبته..<br>ومن يصيبه الموت لا يعود مجدداً.»</blockquote>
+  </section>
+  <figure class="poster">
+    <img src="images/poster.jpg" width="864" height="1152" alt="ملصق رواية العودة: وجه رجل يشقّه خط ذهبي متوهج، نصفه في شارع ليلي حديث ونصفه في معبد فرعوني">
+  </figure>
+</main>
+<footer>© فهد سعد الله</footer>
+</body>
+</html>
